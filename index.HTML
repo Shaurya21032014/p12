@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Css Positioning Playbround</title>
+    <style>
+        .header {
+            position: sticky;
+            top: 0;
+            background-color: azure;
+            color: aquamarine;
+            padding: 20px;
+            text-align: center;
+            font-size: 20px;
+            z-index: 1000;
+        }
+
+        .static-note {
+            position: static;
+            background: red;
+            padding: 15px;
+            margin: 20px;
+            border-left: 4px solid black;
+        }
+
+        .relative-box {
+            position: relative;
+            background: lightblue;
+            padding: 20px;
+            top: 610px;
+            left: 620px;
+            z-index: 20;
+            width: 300px;
+        }
+
+        .container {
+            position: absolute;
+            background: red;
+            margin: 20px;
+            height: 200px;
+        }
+
+        .absolute-box {
+            position: absolute;
+            left: 300px;
+            background: red;
+            color: aqua;
+            padding: 10px;
+            bottom: 170px;
+        }
+
+        .fixed-icon {
+            position: fixed;
+            bottom: 10px;
+            right: 10px;
+            background: green;
+            color: white;
+            padding: 15px;
+            border-radius: 50%;
+            font-size: 20px;
+            z-index: 999;
+        }
+
+        .content {
+            height: 1500px;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="static-note">
+        <strong>static Position; </strong>this element is in normal doucument flow. It doesn't move.
+    </div>
+    <div class="relative-box">
+        <strong>Relative Position </strong>moved 10px down and 20px right from its normal position
+    </div>
+    <div class="container">
+        <p style="padding: 20px;"><strong>relative container </strong>this is a relatively positional box</p>
+        <div class="abosolute-box">
+            abosolute-box
+        </div>
+    </div>
+    <div class="header">sticky - always on top when scrolling </div>
+    <div class="content">
+        <p>scroll down to see how sticky and fixed behave</p>
+        <p>add enough content here to make the page ssscrollable</p>
+    </div>
+    <div class="fixed icon ">😂</div>
+</body>
+
+</html>
